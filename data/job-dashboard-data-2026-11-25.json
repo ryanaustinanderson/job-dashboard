@@ -224,13 +224,13 @@
    ]
   }
  },
- "live_source_note": "The Google Sheet is the live source. This JSON is a snapshot taken Nov 30, 2026 for the dashboard. Re-read the Sheet for current status.",
+ "live_source_note": "The Google Sheet is the live source. This JSON is a snapshot taken Dec 3, 2026 for the dashboard. Re-read the Sheet for current status.",
  "next_up": {
-  "company": "Bank of America",
+  "company": "Amazon",
   "motivation": 2,
   "posting": 3,
-  "advocate": "BofA Recruiter — ROMBA",
-  "note": "Strategy & Management Associate, live Nov 20, NYC limited / Charlotte primary."
+  "advocate": "Jack Erbs (Pets, Customer Success) — ROMBA",
+  "note": "MLDP live $121,200–$163,900, starts Jul 19 2027; Pets is referral-only via Jack Erbs. Moved out of the Top 5 on Dec 3, 2026 when American Express moved to Motivation 3."
  },
  "notes": [
   "LAMP rebuilt Nov 25, 2026: centered on NBMBAA/ROMBA companies and people Ryan actually met, not old 2025 LAMP26 scores.",
@@ -244,7 +244,8 @@
   "Dashboard v3 (Nov 25): every person now opens a contact detail panel — name, company, role, how we met, last contact, next step, status, contact method (mailto only where a real email exists, LinkedIn only where a real URL exists), prior-call notes, and a suggested short outreach email. 'Not in tracker — add it' where a field is missing; nothing invented.",
   "PwC mentor contacts confirmed Nov 25, 2026: Kenny Wang (phone +1 504-717-1588, birthday May 20; also on Instagram, no DM thread found) and Teona Avaliani (mobile (917) 288-2978, lives in Sarasota; Instagram @teona_avaliani, PwC email from her Nov 12, 2025 DM — verify before using). 'Tiona Avara/Alvara' was the wrong spelling — corrected to Teona Avaliani.",
   "Dashboard notes update Nov 25: clicking a person now opens a detail panel with a Notes section (how we met, last contact, relationship, key history, next step). Kenny and Teona panels carry the full summarized history above.",
-  "Refresh Nov 30, 2026: Capital One MBA Product Manager status updated (listed on Simplify Nov 23 — confirm on Capital One site); Kenny Wang and Teona Avaliani next steps simplified to “Reach out — build mentor relationship”; Weekly Summary rolled to week of Nov 30 (0 touches sent)."
+  "Refresh Nov 30, 2026: Capital One MBA Product Manager status updated (listed on Simplify Nov 23 — confirm on Capital One site); Kenny Wang and Teona Avaliani next steps simplified to “Reach out — build mentor relationship”; Weekly Summary rolled to week of Nov 30 (0 touches sent).",
+  "Refresh Dec 3, 2026: American Express bumped to Motivation 3 on Dec 2 — now #5 in the Top 5; Amazon moves to next-up. Live CRM still 66 people; the People tab also gained ~105 research rows on Dec 2 (DoorDash alum Ollie Kassam, Pfizer MRP alumni, internship-era contacts) — not yet qualified into CRM People, so not in dashboard contacts."
  ],
  "overdue_followups": [
   {
@@ -291,7 +292,7 @@
    "note": "Low priority — parked. Post-grad opportunity only, wealth management office in Sarasota. Ryan believes Ernie mainly wanted his parents (Lakewood Ranch) as clients."
   }
  ],
- "snapshot_date": "2026-11-30",
+ "snapshot_date": "2026-12-03",
  "source": "Job Applications Tracker, Google Sheets, spreadsheet ID 1TBbg_GWqIC-lPPsaI4TuAjs-EAL9URY9PnCBjyW-Z5c",
  "top5_lamp": [
   {
@@ -323,11 +324,11 @@
    "note": "4 target Associate roles, NYC, via Tyler intro."
   },
   {
-   "company": "Amazon",
-   "motivation": 2,
-   "posting": 3,
-   "advocate": "Jack Erbs (Pets, Customer Success) — ROMBA; Matt Gates, Sr. Product Manager",
-   "note": "Also top, very hard. MLDP live $121,200-$163,900, starts Jul 19 2027; Pets is referral-only via Jack Erbs. Network strategy, not just the program."
+   "company": "American Express",
+   "motivation": 3,
+   "posting": 1,
+   "advocate": "None named yet — Wharton friends got internships there",
+   "note": "Ryan loves Amex — bumped back to Motivation 3 on Dec 2, 2026; one of his top 2 NYC companies (with BlackRock). Target: Associate Digital Product Manager program (NYC) — verify live posting on Amex careers page before applying."
   }
  ],
  "contacts": [
