@@ -1575,7 +1575,7 @@
  "crm": {
   "companies": 64,
   "people": 66,
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-14",
   "spec": "crm/human-crm-spec-2026-11-25.md",
   "stages": {
    "active": 4,
@@ -1615,7 +1615,7 @@
    "referrals": 0,
    "reply_rate": null,
    "touches_sent": 0,
-   "week_starting": "2026-12-07"
+   "week_starting": "2026-12-14"
   }
  },
  "focus_cards": {
@@ -1657,12 +1657,12 @@
    ]
   }
  },
- "live_source_note": "The Google Sheet is the live source. This JSON is a snapshot taken Dec 13, 2026 for the dashboard. Re-read the Sheet for current status.",
+ "live_source_note": "The Google Sheet is the live source. This JSON is a snapshot taken Dec 14, 2026 for the dashboard. Re-read the Sheet for current status.",
  "next_up": {
-  "advocate": "Jack Erbs (Pets, Customer Success) — ROMBA",
-  "company": "Amazon",
-  "motivation": 2,
-  "note": "MLDP live $121,200–$163,900, starts Jul 19 2027; Pets is referral-only via Jack Erbs. Moved out of the Top 5 on Dec 3, 2026 when American Express moved to Motivation 3.",
+  "advocate": "Ollie Kassam (Head of DashPass Growth Marketing, Chicago, UF MBA alum)",
+  "company": "DoorDash",
+  "motivation": 3,
+  "note": "Bumped to Motivation 3 on Dec 13, 2026 — sixth top-tier company alongside the Top 5. Growth + S&O lane, Chicago and NYC. Live Dec 13: Assoc Mgr, Digital Ordering S&O, Chicago/NYC, $105,400–$155,000, expected filled Dec 16; Manager, Local Markets Growth is Northeast-only. No email on file, LinkedIn pending.",
   "posting": 3
  },
  "notes": [
@@ -1680,7 +1680,8 @@
   "Refresh Nov 30, 2026: Capital One MBA Product Manager status updated (listed on Simplify Nov 23 — confirm on Capital One site); Kenny Wang and Teona Avaliani next steps simplified to “Reach out — build mentor relationship”; Weekly Summary rolled to week of Nov 30 (0 touches sent).",
   "Refresh Dec 3, 2026: American Express bumped to Motivation 3 on Dec 2 — now #5 in the Top 5; Amazon moves to next-up. Live CRM still 66 people; the People tab also gained ~105 research rows on Dec 2 (DoorDash alum Ollie Kassam, Pfizer MRP alumni, internship-era contacts) — not yet qualified into CRM People, so not in dashboard contacts.",
   "Refresh Dec 12, 2026: Weekly Summary rolled to week of Dec 7 (0 touches sent, 0 conversations, 0 referrals); overdue follow-ups now 7 (Chris, resume coach, due Sep 22 added from the Overdue tab). Applications (19), LAMP Top 5, and CRM people (66) unchanged since Dec 3; People tab still 171 rows with ~105 research rows not yet qualified into CRM People.",
-  "Refresh Dec 13, 2026: Sheet unchanged since Dec 12 except formula date rollovers (Next Action Date, Days Since Last Touch, Priority Score). This snapshot carries the Dec 12 changes to GitHub: Weekly Summary week of Dec 7 (0 touches, 0 conversations, 0 referrals), overdue follow-ups 7, applications 19, CRM people 66, LAMP Top 5 unchanged."
+  "Refresh Dec 13, 2026: Sheet unchanged since Dec 12 except formula date rollovers (Next Action Date, Days Since Last Touch, Priority Score). This snapshot carries the Dec 12 changes to GitHub: Weekly Summary week of Dec 7 (0 touches, 0 conversations, 0 referrals), overdue follow-ups 7, applications 19, CRM people 66, LAMP Top 5 unchanged.",
+  "Refresh Dec 14, 2026: DoorDash bumped in the live LAMP list on Dec 13 — Alumni/Advocate N to Y, Motivation 2 to 3, advocate Ollie Kassam (Head of DashPass Growth Marketing, Chicago, UF MBA alum); now next-up after the Top 5 (six Motivation-3 companies). Weekly Summary rolled to week of Dec 14 (0 touches, 0 conversations, 0 referrals, overdue 7). Applications (19), CRM people (66), and contacts otherwise unchanged since Dec 13 except formula date rollovers."
  ],
  "overdue_followups": [
   {
@@ -1733,7 +1734,7 @@
    "note": "Low priority — parked. Post-grad opportunity only, wealth management office in Sarasota. Ryan believes Ernie mainly wanted his parents (Lakewood Ranch) as clients."
   }
  ],
- "snapshot_date": "2026-12-13",
+ "snapshot_date": "2026-12-14",
  "source": "Job Applications Tracker, Google Sheets, spreadsheet ID 1TBbg_GWqIC-lPPsaI4TuAjs-EAL9URY9PnCBjyW-Z5c",
  "top5_lamp": [
   {
