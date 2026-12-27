@@ -1575,7 +1575,7 @@
  "crm": {
   "companies": 64,
   "people": 66,
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-27",
   "spec": "crm/human-crm-spec-2026-11-25.md",
   "stages": {
    "active": 4,
@@ -1657,7 +1657,7 @@
    ]
   }
  },
- "live_source_note": "The Google Sheet is the live source. This JSON is a snapshot taken Dec 26, 2026 for the dashboard. Re-read the Sheet for current status.",
+ "live_source_note": "The Google Sheet is the live source. This JSON is a snapshot taken Dec 27, 2026 for the dashboard. Re-read the Sheet for current status.",
  "next_up": {
   "advocate": "Ollie Kassam (Head of DashPass Growth Marketing, Chicago, UF MBA alum)",
   "company": "DoorDash",
@@ -1689,7 +1689,8 @@
   "Refresh Dec 23, 2026: Sheet unchanged since Dec 22 except formula date rollovers. Weekly Summary week of Dec 21 (0 touches, 0 conversations, 0 referrals, overdue 8, active 4, nurture 50). This snapshot carries the Dec 21-23 state to GitHub (the Dec 21 and Dec 22 snapshots did not land; remote was still Dec 20): overdue follow-ups 8, five recruiter follow-ups now due Dec 23. Applications (19), CRM people (66), LAMP Top 5 with DoorDash next-up unchanged.",
   "Refresh Dec 24, 2026: Sheet unchanged since Dec 23 except formula date rollovers. Weekly Summary week of Dec 21 (0 touches, 0 conversations, 0 referrals, overdue 8, active 4, nurture 50). This snapshot carries the Dec 21-24 state to GitHub (the Dec 21, Dec 22, and Dec 23 snapshots did not land; remote was still Dec 20): overdue follow-ups 8, five recruiter follow-ups now due Dec 24. Applications (19), CRM people (66), LAMP Top 5 with DoorDash next-up unchanged.",
   "Refresh Dec 25, 2026: Sheet unchanged since Dec 24 except formula date rollovers. Weekly Summary week of Dec 21 (0 touches, 0 conversations, 0 referrals, overdue 8, active 4, nurture 50). This snapshot carries the Dec 21-25 state to GitHub (the Dec 21, Dec 22, Dec 23, and Dec 24 snapshots did not land; remote was still Dec 20): overdue follow-ups 8, five recruiter follow-ups now due Dec 25. Applications (19), CRM people (66), LAMP Top 5 with DoorDash next-up unchanged.",
-  "Refresh Dec 26, 2026: Sheet unchanged since Dec 25 except formula date rollovers. Weekly Summary week of Dec 21 (0 touches, 0 conversations, 0 referrals, overdue 8, active 4, nurture 50). This snapshot carries the Dec 21-26 state to GitHub (the Dec 21, Dec 22, Dec 23, Dec 24, and Dec 25 snapshots did not land; remote was still Dec 20): overdue follow-ups 8, five recruiter follow-ups now due Dec 26. Applications (19), CRM people (66), LAMP Top 5 with DoorDash next-up unchanged."
+  "Refresh Dec 26, 2026: Sheet unchanged since Dec 25 except formula date rollovers. Weekly Summary week of Dec 21 (0 touches, 0 conversations, 0 referrals, overdue 8, active 4, nurture 50). This snapshot carries the Dec 21-26 state to GitHub (the Dec 21, Dec 22, Dec 23, Dec 24, and Dec 25 snapshots did not land; remote was still Dec 20): overdue follow-ups 8, five recruiter follow-ups now due Dec 26. Applications (19), CRM people (66), LAMP Top 5 with DoorDash next-up unchanged.",
+  "Refresh Dec 27, 2026: Sheet unchanged since Dec 26 except formula date rollovers. Weekly Summary week of Dec 21 (0 touches, 0 conversations, 0 referrals, overdue 8, active 4, nurture 50). Overdue follow-ups 8, five recruiter follow-ups now due Dec 27. Applications (19), CRM people (66), LAMP Top 5 with DoorDash next-up unchanged."
  ],
  "overdue_followups": [
   {
@@ -1712,31 +1713,31 @@
   },
   {
    "company": "Spencer Stuart",
-   "due": "2026-12-26",
+   "due": "2026-12-27",
    "name": "Chad Plenge",
    "next_step": "LinkedIn follow-up (was due 2026-10-06)"
   },
   {
    "company": "Pfizer",
-   "due": "2026-12-26",
+   "due": "2026-12-27",
    "name": "Pfizer Recruiter",
    "next_step": "Follow up on Commercial Ops + Marketing (was due 2026-10-07)"
   },
   {
    "company": "JPMorgan Chase",
-   "due": "2026-12-26",
+   "due": "2026-12-27",
    "name": "Chase Recruiter",
    "next_step": "Thank-you + follow up on 2 requests (was due 2026-10-07)"
   },
   {
    "company": "Bank of America",
-   "due": "2026-12-26",
+   "due": "2026-12-27",
    "name": "BofA Recruiter",
    "next_step": "Clarify NYC placement (was due 2026-10-08)"
   },
   {
    "company": "Accenture",
-   "due": "2026-12-26",
+   "due": "2026-12-27",
    "name": "Accenture Recruiter",
    "next_step": "LinkedIn follow-up (was due 2026-10-10)"
   }
@@ -1748,7 +1749,7 @@
    "note": "Low priority — parked. Post-grad opportunity only, wealth management office in Sarasota. Ryan believes Ernie mainly wanted his parents (Lakewood Ranch) as clients."
   }
  ],
- "snapshot_date": "2026-12-26",
+ "snapshot_date": "2026-12-27",
  "source": "Job Applications Tracker, Google Sheets, spreadsheet ID 1TBbg_GWqIC-lPPsaI4TuAjs-EAL9URY9PnCBjyW-Z5c",
  "top5_lamp": [
   {
